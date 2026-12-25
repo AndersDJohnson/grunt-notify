@@ -52,6 +52,6 @@
   "dependencies": {
     "stack-parser": "~0.0.1",
     "which": "~1.0.5",
-    "semver": "~2.1.0"
+    "semver": "~7.8.6"
   }
 }
